@@ -8,6 +8,7 @@ I build the systems that take a service business from a new enquiry to a booked 
 
 | Language | Project | What it does | Try it |
 | :--- | :--- | :--- | :--- |
+| C++ | [SlotMosaic](https://github.com/akhilgurrala1-hub/slotmosaic) | Repacks technician visits and measures recovered booking value after travel. | [Compare routes](https://github.com/akhilgurrala1-hub/slotmosaic#slotmosaic) |
 | Go | [HookSentinel](https://github.com/akhilgurrala1-hub/hooksentinel) | Checks webhook retries for duplicate writes and latency overruns. | [Run locally](https://github.com/akhilgurrala1-hub/hooksentinel#hooksentinel) |
 | Python | [SourceBalance](https://github.com/akhilgurrala1-hub/sourcebalance) | Estimates booking credit and downside risk when ad spend moves between channels. | [Run the demo](https://github.com/akhilgurrala1-hub/sourcebalance#sourcebalance) |
 | Rust / WASM | [Handoff Ledger](https://github.com/akhilgurrala1-hub/handoff-ledger) | Finds missed leads and unpaid quotes across four exports. | [Audit exports](https://handoff-ledger-ashy.vercel.app) |
