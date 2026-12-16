@@ -11,4 +11,4 @@ Founder of [ARG Core Solutions](https://argcoresolutions.com). I build tools for
 | [HookSentinel](https://github.com/akhilgurrala1-hub/hooksentinel) | `Go` | Can a webhook retry write the same payment twice? |
 | [pg-opscheck](https://github.com/akhilgurrala1-hub/pg-opscheck) | `PL/pgSQL` | Do tenant boundaries hold in a two-role CRM test? |
 
-[Replay lead traffic](https://replywindow.vercel.app) · [Audit a handoff](https://handoff-ledger-ashy.vercel.app) · [Contact](mailto:hello@argcoresolutions.com)
+[Replay lead traffic](https://replywindow.vercel.app) · [Audit a handoff](https://handoff-ledger-ashy.vercel.app) · [Contact](mailto:akhilgurrala1@gmail.com)
