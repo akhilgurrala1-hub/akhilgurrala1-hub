@@ -1,6 +1,6 @@
 # Akhil Gurrala
 
-Founder of [ARG Core Solutions](https://argcoresolutions.com). I build tools for service teams, from the first lead to the final invoice.
+[ARG Core Solutions](https://argcoresolutions.com). I build tools for service teams, from the first lead to the final invoice.
 
 | Project | Language | Question it answers |
 | :--- | :--- | :--- |
